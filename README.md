@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ciscg" alt="ciscg" /></a> </p>
 
-- 🔭 I’m currently working on [EstudoJava](https://github.com/CiscG/EstudoJava)
+- 🔭 I’m currently working on [AnimeP2PTestServer](https://github.com/CiscG/AnimeP2PTestServer)
 
 - 🌱 I’m currently learning **Spring boot, Java, Python**
 
