@@ -37,20 +37,31 @@ Aprofundando meus conhecimentos em **Java, Spring Boot e Python**, enquanto dese
 | [Quiz Multiplayer](https://github.com/CiscG/QuizMultiplayerBackend) | Backend para um quiz com vários jogadores | Node.js, Express, SQLite |
 | [Kahoot Clone](https://github.com/CiscG/Kahoot-clone-) | Jogo de perguntas e respostas em tempo real para vários jogadores | Node.js, Express, SQLite, C#, Unity |
 
-## 🛠️ Tecnologias
+## Tecnologias e Ferramentas
 
-**Linguagens**
+### Linguagens
+[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![C#](https://skillicons.dev/icons?i=cs)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+[![JavaScript](https://skillicons.dev/icons?i=js)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-![Linguagens](https://skillicons.dev/icons?i=java,python,js,cs,c,html,css)
+### Frameworks
+[![Spring](https://skillicons.dev/icons?i=spring)](https://spring.io/projects/spring-boot)
+[![React](https://skillicons.dev/icons?i=react)](https://react.dev/)
+[![Node.js](https://skillicons.dev/icons?i=nodejs)](https://nodejs.org/)
+[![Flask](https://skillicons.dev/icons?i=flask)](https://flask.palletsprojects.com/)
 
-**Frameworks e bancos de dados**
+### Bancos de dados
+[![PostgreSQL](https://skillicons.dev/icons?i=postgres)](https://www.postgresql.org/)
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
+[![SQLite](https://skillicons.dev/icons?i=sqlite)](https://www.sqlite.org/)
 
-![Frameworks e bancos](https://skillicons.dev/icons?i=spring,nodejs,express,react,flask,mongodb,postgres,mysql,sqlite)
-
-**Ferramentas**
-
-![Ferramentas](https://skillicons.dev/icons?i=git,github,linux,electron,unity)
-
+### Ferramentas
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![Docker](https://skillicons.dev/icons?i=docker)](https://www.docker.com/)
+[![Linux](https://skillicons.dev/icons?i=linux)](https://www.linux.org/)
 ## 📫 Contato
 
 [![E-mail](https://img.shields.io/badge/E--mail-fgss98%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:fgss98@gmail.com)
