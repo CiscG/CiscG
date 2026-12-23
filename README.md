@@ -1,37 +1,29 @@
 # Olá, eu sou o Francisco! 👋
 
-Sou formado em **Tecnologia em Jogos Digitais pela Universidade Feevale** e atualmente curso **Ciência da Computação na UNIJUÍ**, em Santa Rosa (RS).
+Sou formado em **Tecnologia em Jogos Digitais pela Universidade Feevale**, em Novo Hamburgo (RS), e atualmente curso **Ciência da Computação na UNIJUÍ**, em Santa Rosa (RS).
 
-Minha trajetória combina desenvolvimento de software, programação interativa e tecnologia da informação. Tenho experiência com desenvolvimento utilizando C# e Unity, além de projetos envolvendo aplicações web, APIs REST, comunicação em tempo real, automação e processamento de dados.
+Minha trajetória na tecnologia começou com o desenvolvimento de jogos, utilizando **C# e Unity**, onde desenvolvi meu interesse por programação, lógica e aplicações interativas. Atualmente, amplio essa experiência com estudos e projetos voltados ao **desenvolvimento backend, integração de sistemas e automação**.
 
-- 🎓 Tecnólogo em Jogos Digitais — Universidade Feevale (Novo Hamburgo/RS)
-- 🎓 Bacharelando em Ciência da Computação — UNIJUÍ
-- 💼 Experiência em desenvolvimento Unity e suporte técnico de TI
-- 💻 Interesse em desenvolvimento backend, integração de sistemas e automação
-- 🌱 Atualmente estudando Java, Spring Boot e Python
+Também tenho experiência com suporte técnico de TI, o que me proporcionou uma visão mais ampla sobre tecnologia, desde o desenvolvimento de soluções até a resolução de problemas em ambientes reais.
 
-
-
-
-
-# Olá, eu sou o Francisco! 👋
-
-Comecei na tecnologia pelos jogos digitais, desenvolvendo com **C# e Unity**, e foi ali que peguei gosto por programação interativa. Hoje amplio essa base na Ciência da Computação, com foco em **backend, integração de sistemas e automação**.
-
-Também já atuei com suporte técnico de TI, o que me ensinou a olhar para o problema de quem usa o sistema, e não só para o código. Nos meus projetos você vai encontrar aplicações web, APIs REST, comunicação em tempo real e processamento de dados.
+Nos meus projetos, exploro diferentes áreas do desenvolvimento de software, incluindo aplicações web, APIs REST, comunicação em tempo real, automação de processos e processamento de dados.
 
 ## 🎓 Formação
 
-- **Tecnólogo em Jogos Digitais**, Universidade Feevale (Novo Hamburgo/RS)
-- **Bacharelado em Ciência da Computação** (em andamento), UNIJUÍ (Santa Rosa/RS)
+- **Tecnólogo em Jogos Digitais** — Universidade Feevale (Novo Hamburgo/RS)
+- **Bacharelado em Ciência da Computação** (em andamento) — UNIJUÍ (Santa Rosa/RS)
+
+## 💻 Experiência e interesses
+
+- Desenvolvimento de aplicações com C#, Unity, Java e Python.
+- Desenvolvimento backend e APIs REST.
+- Integração de sistemas e automação de processos.
+- Aplicações web e comunicação em tempo real.
+- Suporte técnico, infraestrutura e ambientes Linux.
 
 ## 🌱 Atualmente
 
-Estudando **Java, Spring Boot e Python**.
-
-
-
-
+Aprofundando meus conhecimentos em **Java, Spring Boot e Python**, enquanto desenvolvo projetos práticos envolvendo desenvolvimento de software, integração de sistemas e processamento de dados.
 
 
 ## 🚀 Projetos em destaque
