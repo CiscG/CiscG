@@ -10,6 +10,30 @@ Minha trajetória combina desenvolvimento de software, programação interativa 
 - 💻 Interesse em desenvolvimento backend, integração de sistemas e automação
 - 🌱 Atualmente estudando Java, Spring Boot e Python
 
+
+
+
+
+# Olá, eu sou o Francisco! 👋
+
+Comecei na tecnologia pelos jogos digitais, desenvolvendo com **C# e Unity**, e foi ali que peguei gosto por programação interativa. Hoje amplio essa base na Ciência da Computação, com foco em **backend, integração de sistemas e automação**.
+
+Também já atuei com suporte técnico de TI, o que me ensinou a olhar para o problema de quem usa o sistema, e não só para o código. Nos meus projetos você vai encontrar aplicações web, APIs REST, comunicação em tempo real e processamento de dados.
+
+## 🎓 Formação
+
+- **Tecnólogo em Jogos Digitais**, Universidade Feevale (Novo Hamburgo/RS)
+- **Bacharelado em Ciência da Computação** (em andamento), UNIJUÍ (Santa Rosa/RS)
+
+## 🌱 Atualmente
+
+Estudando **Java, Spring Boot e Python**.
+
+
+
+
+
+
 ## 🚀 Projetos em destaque
 
 | Projeto | O que é | Tecnologias |
