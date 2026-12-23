@@ -35,6 +35,7 @@ Aprofundando meus conhecimentos em **Java, Spring Boot e Python**, enquanto dese
 | [Fake news sobre arboviroses](https://github.com/CiscG/MachineLearning) | Classificador de notícias falsas sobre dengue e zika | Python, Naive Bayes |
 | [Clone do Airbnb](https://github.com/CiscG/ProjetoCamadaNegociosf2) | Plataforma acadêmica de aluguel por temporada, em camadas | Spring Boot, MongoDB, React |
 | [Quiz Multiplayer](https://github.com/CiscG/QuizMultiplayerBackend) | Backend para um quiz com vários jogadores | Node.js, Express, SQLite |
+| [Kahoot Clone](https://github.com/CiscG/Kahoot-clone-) | Jogo de perguntas e respostas em tempo real para vários jogadores | Node.js, Express, SQLite, C#, Unity |
 
 ## 🛠️ Tecnologias
 
