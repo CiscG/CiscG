@@ -1,10 +1,14 @@
-# Olá, eu sou o Francisco 👋
+# Olá, eu sou o Francisco! 👋
 
-Estudante de **Ciência da Computação na UNIJUÍ**, em Santa Rosa (RS). Gosto de construir coisas que funcionam de ponta a ponta: aplicações web, comunicação em tempo real, automações e projetos com dados.
+Sou formado em **Tecnologia em Jogos Digitais pela Universidade Feevale** e atualmente curso **Ciência da Computação na UNIJUÍ**, em Santa Rosa (RS).
 
-- 💼 Experiência como estagiário de TI (CIEE/FUMSSAR) e desenvolvedor Unity (LabX/Universidade Feevale)
-- 🔭 Trabalhando em um app de compartilhamento de tela P2P com áudio isolado
-- 🌱 Estudando Java, Spring Boot e Python
+Minha trajetória combina desenvolvimento de software, programação interativa e tecnologia da informação. Tenho experiência com desenvolvimento utilizando C# e Unity, além de projetos envolvendo aplicações web, APIs REST, comunicação em tempo real, automação e processamento de dados.
+
+- 🎓 Tecnólogo em Jogos Digitais — Universidade Feevale (Novo Hamburgo/RS)
+- 🎓 Bacharelando em Ciência da Computação — UNIJUÍ
+- 💼 Experiência em desenvolvimento Unity e suporte técnico de TI
+- 💻 Interesse em desenvolvimento backend, integração de sistemas e automação
+- 🌱 Atualmente estudando Java, Spring Boot e Python
 
 ## 🚀 Projetos em destaque
 
