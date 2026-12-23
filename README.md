@@ -33,4 +33,4 @@ Estudante de **Ciência da Computação na UNIJUÍ**, em Santa Rosa (RS). Gosto 
 ## 📫 Contato
 
 [![E-mail](https://img.shields.io/badge/E--mail-fgss98%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:fgss98@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francisco-0A66C2)](https://linkedin.com/in/216290114)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Francisco-0A66C2)](https://www.linkedin.com/in/francisco-gabriel-sousa-216290114/)
